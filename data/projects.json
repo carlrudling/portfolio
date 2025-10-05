@@ -1,0 +1,278 @@
+[
+  {
+    "slug": "manifesta",
+    "title": "Manifesta",
+    "summary": "An AI-powered ‘Higher Self’ companion for spiritual growth through chat, journaling, dream logging, and shadow work.",
+    "role": "Founder & Full-Stack Developer",
+    "year": "2025",
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase (PostgreSQL)",
+      "Tailwind",
+      "OpenAI API",
+      "Vercel",
+      "Stripe"
+    ],
+    "tags": ["web", "fullstack", "ai", "wellbeing"],
+    "coverImage": "/images/projects/manifesta/hero.png",
+    "screenshots": [
+      {
+        "src": "/images/projects/manifesta/1.png",
+        "caption": "The tools that Manifesta provides"
+      },
+      {
+        "src": "/images/projects/manifesta/2.png",
+        "caption": "Chatting with your Higher Self"
+      },
+      {
+        "src": "/images/projects/manifesta/3.png",
+        "caption": "Benefits of using Manifesta"
+      }
+    ],
+    "links": {
+      "live": "https://manifesta.cc",
+      "repo": "https://github.com/yourusername/manifesta"
+    },
+    "problem": "People seeking spiritual growth often bounce between religious chatbots and clinical therapy apps that don’t feel personal. They need a private, always-available guide that speaks their language, remembers their journey, and supports practices like dream journaling and shadow work.",
+    "approach": "Created an AI agent that the user designs as their ‘Higher Self.’ Built guided systems for journaling, shadow work, and dream logging where the AI provides interpretations and insights after entries are written. Implemented a Monthly Soul Summary feature, where the AI analyzes all user input from the month, produces a reflective overview, and recommends a personal focus for the coming weeks. Built a lightweight memory system in Supabase that integrates key insights into future conversations. The app was developed with Next.js, Tailwind, Supabase, OpenAI, and deployed on Vercel with Stripe powering premium features.",
+    "outcome": "Launched a working web-based MVP where users could chat with their Higher Self, journal with guided prompts, and receive monthly soul summaries. While only lightly tested, early feedback suggested that the concept resonated but would work better as a dedicated mobile app for journaling and daily reflections.",
+    "learnings": [
+      "This type of application works best as a mobile app rather than a web version, since journaling and daily reflections are more natural on mobile",
+      "Learned how to design an AI-powered system tailored for a specific niche (spiritual growth)",
+      "Implemented a lightweight memory system in Supabase that enabled the AI to maintain continuity and provide more valuable, personalized conversations"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "stayjournal",
+    "title": "StayJournal",
+    "summary": "A SaaS tool for rental hosts to create digital guestbooks with local recommendations, translations, check-in notifications, and renter feedback collection.",
+    "role": "Founder & Full-Stack Developer",
+    "year": "2025",
+    "tech": [
+      "Vite",
+      "React",
+      "TypeScript",
+      "TailwindCSS",
+      "Supabase",
+      "Google Translate API",
+      "WhatsApp Cloud API",
+      "Stripe"
+    ],
+    "tags": ["web", "fullstack", "saas", "hospitality", "mvp"],
+    "coverImage": "/images/projects/stayjournal/hero.png",
+    "screenshots": [
+      {
+        "src": "/images/projects/stayjournal/1.png",
+        "caption": "Example of a guidebook made with StayJournal"
+      },
+      {
+        "src": "/images/projects/stayjournal/2.png",
+        "caption": "Dashboard showing the different actions a user can take"
+      },
+      {
+        "src": "/images/projects/stayjournal/3.png",
+        "caption": "Creating a new guidebook"
+      }
+    ],
+    "links": {
+      "live": "null",
+      "repo": "https://github.com/yourusername/ecommerce-platform"
+    },
+    "problem": "Hosts on platforms like Airbnb often struggle to share all essential information, local tips, and check-in details in a structured and accessible way. Paper guestbooks are outdated, and many digital solutions lack translation or direct host notifications.",
+    "approach": "Built a SaaS prototype where rental owners could generate digital guestbooks for their properties. Features included essential information pages, arrival and departure instructions, and a recommendation system for local spots. Integrated Google Translate API to make guidebooks accessible in the guest’s language, and implemented WhatsApp Cloud API to notify hosts automatically when guests checked in. Added a feedback system so hosts could collect valuable insights at the end of each stay. The app was developed using Vite, TypeScript, Tailwind, and Supabase.",
+    "outcome": "Delivered a working prototype with full core features but did not launch to production. Realized during the build that several similar products already existed in the market, which highlighted the need for deeper market research before investing further.",
+    "learnings": [
+      "Learned how to implement the WhatsApp API for automatic check-in notifications",
+      "Integrated Google Translate API to provide multi-language guestbook support",
+      "Explored building with Vite and Lovable instead of Next.js, expanding my frontend stack",
+      "Gained the insight that strong technical builds also require thorough market validation to succeed"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "selectit-ai",
+    "title": "SelectIT AI",
+    "summary": "An AI-powered tool that recommends the best CRM/ERP system for a business by analyzing their profile and needs.",
+    "role": "Founder & Full-Stack Developer",
+    "year": "2025",
+    "tech": [
+      "Vite",
+      "React",
+      "TypeScript",
+      "TailwindCSS",
+      "Supabase",
+      "OpenAI API",
+      "Stripe"
+    ],
+    "tags": ["web", "ai", "saas", "crm", "erp", "prototype"],
+    "coverImage": "/images/projects/selectit-ai/hero.png",
+    "screenshots": [
+      {
+        "src": "/images/projects/selectit-ai/1.png",
+        "caption": "Step-by-step questionnaire to capture business needs"
+      },
+      {
+        "src": "/images/projects/selectit-ai/2.png",
+        "caption": "First rule-based recommendations after answering the questionnaire"
+      },
+      {
+        "src": "/images/projects/selectit-ai/3.png",
+        "caption": "The option for AI analysis of the business profile"
+      }
+    ],
+    "links": {
+      "live": null,
+      "repo": "https://github.com/carlrudling/selectit-ai"
+    },
+    "problem": "Companies often choose CRM/ERP systems through consultants. But since most consulting firms specialize in just a few systems, businesses unknowingly limit their options and may end up with an ill-fitting solution. Choosing the wrong system can lead to costly implementations, poor adoption, and failed digital transformations.",
+    "approach": "Built a prototype where businesses answered a structured set of questions about their profile, operations, and system needs. Using the OpenAI API, the app generated tailored recommendations for which CRM/ERP system would fit them best. Data was stored in Supabase, and the UI was first scaffolded in Lovable (with Vite) and later refined in Cursor with React and TailwindCSS.",
+    "outcome": "Created a working prototype that could generate relevant recommendations, but never launched publicly. The project validated the concept and gave me hands-on experience with AI APIs, structured questionnaires, and mapping business profiles to system requirements.",
+    "learnings": [
+      "First experience building with the OpenAI API and integrating AI into a product",
+      "Learned the importance of high-quality, well-structured reference data — the accuracy of system information was just as critical as user input",
+      "Explored building with Vite/Lovable and refining workflows in Cursor",
+      "Reinforced the importance of validating market demand before committing to further development"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "inzider",
+    "title": "Inzider",
+    "summary": "A marketplace platform for travel influencers to sell curated travel itineraries and packages of their favorite spots.",
+    "role": "Founder & Full-Stack Developer",
+    "year": "2025",
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "TailwindCSS",
+      "MongoDB Atlas",
+      "Mongoose",
+      "Cloudflare R2",
+      "Stripe Connect"
+    ],
+    "tags": ["web", "marketplace", "travel", "stripe", "prototype"],
+    "coverImage": "/images/projects/inzider/hero.png",
+    "screenshots": [
+      {
+        "src": "/images/projects/inzider/1.png",
+        "caption": "Travel influencer dashboard with their curated packages"
+      },
+      {
+        "src": "/images/projects/inzider/2.png",
+        "caption": "Creating a new travel itinerary"
+      },
+      {
+        "src": "/images/projects/inzider/3.png",
+        "caption": "The goto packages made by the influencer"
+      }
+    ],
+    "links": {
+      "live": null,
+      "repo": "https://github.com/yourusername/inzider"
+    },
+    "problem": "Travel influencers often share their go-to spots and curated trips on social media, but monetizing this knowledge is difficult. Existing platforms rarely let influencers sell full itineraries or packages in a structured way while directly earning from their followers.",
+    "approach": "Built a marketplace MVP where travel influencers could create and sell digital packages of their favorite spots and curated itineraries. Integrated Stripe Connect to enable direct influencer payouts, used Cloudflare R2 for image and video storage, and built the backend with MongoDB Atlas using Mongoose. The frontend was implemented with Next.js and TailwindCSS for a modern, mobile-friendly interface.",
+    "outcome": "Delivered a functioning prototype with full marketplace flow, including influencer onboarding, package creation, media storage, and Stripe-powered checkout. The app was never launched publicly but served as a valuable exploration of building a niche marketplace.",
+    "learnings": [
+      "Learned how to set up Stripe Connect for multi-vendor payouts and marketplace flows",
+      "Worked with Cloudflare R2 for efficient and secure media storage",
+      "Deepened experience building with MongoDB Atlas and Mongoose for data modeling",
+      "Understood the complexity of launching a marketplace, where both supply and demand must be built simultaneously"
+    ],
+    "featured": false
+  },
+
+  {
+    "slug": "taletwist",
+    "title": "Taletwist",
+    "summary": "A real-time multiplayer party game inspired by Kahoot and social games like Guess Who and Hot Seat, where quizzes and challenges are created about the players themselves.",
+    "role": "Founder & Full-Stack Developer",
+    "year": "2024",
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "TailwindCSS",
+      "Socket.IO",
+      "MongoDB",
+      "Google Auth",
+      "Cloudflare",
+      "DigitalOcean"
+    ],
+    "tags": ["web", "multiplayer", "realtime", "game", "mvp"],
+    "coverImage": "/images/projects/taletwist/hero.png",
+    "screenshots": [
+      {
+        "src": "/images/projects/taletwist/1.png",
+        "caption": "People playing Taletwist"
+      },
+      {
+        "src": "/images/projects/taletwist/2.png",
+        "caption": "Player answering a question and seeing the results"
+      },
+      {
+        "src": "/images/projects/taletwist/hero.png",
+        "caption": "Starting a new game, players join through a game code"
+      }
+    ],
+    "links": {
+      "live": null,
+      "repo": "https://github.com/yourusername/taletwist"
+    },
+    "problem": "Afterworks and social gatherings often revolve around quizzes and party games, but most digital quiz platforms like Kahoot are generic and not personalized to the players. I wanted to create a game that was real-time, fun, and directly about the people playing.",
+    "approach": "Built a multiplayer web game where players log in with Google Auth and join a shared session via a code. Using Socket.IO, the server broadcasted events in real-time so all players received the same questions and could respond simultaneously. The app allowed questions to be about the players themselves, adding a social twist. I deployed the app on DigitalOcean with manual server setup, used MongoDB for persistence, and Cloudflare for image storage, CDN and security.",
+    "outcome": "Launched and successfully tested the game with 15 players in a real session. While it worked, maintaining consistent real-time connections across all users proved challenging and highlighted the complexity of WebSocket-based apps. The test validated the fun concept but also revealed the technical hurdles of scaling such a game.",
+    "learnings": [
+      "Gained deep experience building real-time apps with Socket.IO and managing WebSocket connections",
+      "Learned how difficult it is to ensure reliable event delivery to all users in multiplayer environments",
+      "Worked with MongoDB for persistence and Cloudflare for image storage, CDN and security",
+      "Set up and deployed on DigitalOcean, learning hands-on server management beyond serverless platforms",
+      "Understood the unique technical and design challenges of multiplayer game development"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "weeklythanks",
+    "title": "WeeklyThanks",
+    "summary": "An iOS app that spreads gratitude by letting users send beautifully designed thank-you cards to their contacts — no app required for the recipient.",
+    "role": "Founder & iOS Developer",
+    "year": "2023",
+    "tech": ["SwiftUI", "Local Storage", "Apple Connect", "TestFlight"],
+    "tags": ["ios", "swiftui", "mobile", "gratitude", "personal-project"],
+    "coverImage": "/images/projects/weeklythanks/hero.png",
+    "screenshots": [
+      {
+        "src": "/images/projects/weeklythanks/1.png",
+        "caption": "User writing a thank-you message"
+      },
+      {
+        "src": "/images/projects/weeklythanks/2.png",
+        "caption": "Sending a thank-you card"
+      },
+      {
+        "src": "/images/projects/weeklythanks/3.png",
+        "caption": "Choosing a design for the thank-you card"
+      }
+    ],
+    "links": {
+      "live": null,
+      "repo": null
+    },
+    "problem": "It’s easy to forget to express gratitude in daily life, and most apps for gratitude focus only on journaling. I wanted to create something that encouraged actively sending thanks to others in a fun, accessible way.",
+    "approach": "Built an iOS app in SwiftUI where users can pick a thank-you card design, add a personal message, and send it directly as an SMS/MMS screenshot to a contact — making it frictionless for recipients since they don’t need the app. Added the option to send a card to oneself, helping users also cultivate gratitude inwardly. Used local storage for lightweight persistence and distributed the app through Apple Connect and TestFlight for testing with friends and family.",
+    "outcome": "Released a working app to friends and family who used it as a lighthearted way to share gratitude. Though never launched publicly, it demonstrated the concept and spread positivity among early testers.",
+    "learnings": [
+      "First experience developing an iOS app using SwiftUI",
+      "Learned how to set up Apple Connect and TestFlight for distribution",
+      "Explored local data persistence in SwiftUI",
+      "Implemented local notifications to remind users to practice gratitude",
+      "Learned to structure SwiftUI code using the MVVM (Model–View–ViewModel) pattern",
+      "Understood how to design user flows around gratitude and low-friction sharing"
+    ],
+    "featured": false
+  }
+]
