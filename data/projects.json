@@ -33,7 +33,7 @@
     ],
     "links": {
       "live": "https://manifesta.cc",
-      "repo": "https://github.com/yourusername/manifesta"
+      "repo": "https://github.com/carlrudling/manifesta"
     },
     "problem": "People seeking spiritual growth often bounce between religious chatbots and clinical therapy apps that don’t feel personal. They need a private, always-available guide that speaks their language, remembers their journey, and supports practices like dream journaling and shadow work.",
     "approach": "Created an AI agent that the user designs as their ‘Higher Self.’ Built guided systems for journaling, shadow work, and dream logging where the AI provides interpretations and insights after entries are written. Implemented a Monthly Soul Summary feature, where the AI analyzes all user input from the month, produces a reflective overview, and recommends a personal focus for the coming weeks. Built a lightweight memory system in Supabase that integrates key insights into future conversations. The app was developed with Next.js, Tailwind, Supabase, OpenAI, and deployed on Vercel with Stripe powering premium features.",
@@ -78,8 +78,7 @@
       }
     ],
     "links": {
-      "live": "null",
-      "repo": "https://github.com/yourusername/ecommerce-platform"
+      "repo": "https://github.com/carlrudling/stayjournal4"
     },
     "problem": "Hosts on platforms like Airbnb often struggle to share all essential information, local tips, and check-in details in a structured and accessible way. Paper guestbooks are outdated, and many digital solutions lack translation or direct host notifications.",
     "approach": "Built a SaaS prototype where rental owners could generate digital guestbooks for their properties. Features included essential information pages, arrival and departure instructions, and a recommendation system for local spots. Integrated Google Translate API to make guidebooks accessible in the guest’s language, and implemented WhatsApp Cloud API to notify hosts automatically when guests checked in. Added a feedback system so hosts could collect valuable insights at the end of each stay. The app was developed using Vite, TypeScript, Tailwind, and Supabase.",
@@ -172,7 +171,7 @@
     ],
     "links": {
       "live": null,
-      "repo": "https://github.com/yourusername/inzider"
+      "repo": "https://github.com/carlrudling/inzider"
     },
     "problem": "Travel influencers often share their go-to spots and curated trips on social media, but monetizing this knowledge is difficult. Existing platforms rarely let influencers sell full itineraries or packages in a structured way while directly earning from their followers.",
     "approach": "Built a marketplace MVP where travel influencers could create and sell digital packages of their favorite spots and curated itineraries. Integrated Stripe Connect to enable direct influencer payouts, used Cloudflare R2 for image and video storage, and built the backend with MongoDB Atlas using Mongoose. The frontend was implemented with Next.js and TailwindCSS for a modern, mobile-friendly interface.",
@@ -221,7 +220,7 @@
     ],
     "links": {
       "live": null,
-      "repo": "https://github.com/yourusername/taletwist"
+      "repo": "https://github.com/carlrudling/taletwist2"
     },
     "problem": "Afterworks and social gatherings often revolve around quizzes and party games, but most digital quiz platforms like Kahoot are generic and not personalized to the players. I wanted to create a game that was real-time, fun, and directly about the people playing.",
     "approach": "Built a multiplayer web game where players log in with Google Auth and join a shared session via a code. Using Socket.IO, the server broadcasted events in real-time so all players received the same questions and could respond simultaneously. The app allowed questions to be about the players themselves, adding a social twist. I deployed the app on DigitalOcean with manual server setup, used MongoDB for persistence, and Cloudflare for image storage, CDN and security.",
@@ -260,7 +259,7 @@
     ],
     "links": {
       "live": null,
-      "repo": null
+      "repo": "https://github.com/carlrudling/weeklythanks"
     },
     "problem": "It’s easy to forget to express gratitude in daily life, and most apps for gratitude focus only on journaling. I wanted to create something that encouraged actively sending thanks to others in a fun, accessible way.",
     "approach": "Built an iOS app in SwiftUI where users can pick a thank-you card design, add a personal message, and send it directly as an SMS/MMS screenshot to a contact — making it frictionless for recipients since they don’t need the app. Added the option to send a card to oneself, helping users also cultivate gratitude inwardly. Used local storage for lightweight persistence and distributed the app through Apple Connect and TestFlight for testing with friends and family.",
